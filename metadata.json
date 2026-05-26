@@ -1,0 +1,6 @@
+{
+  "name": "CodeVision AI",
+  "description": "AI-powered code to algorithm and flowchart visualizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
